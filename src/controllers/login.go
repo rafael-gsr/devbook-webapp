@@ -6,6 +6,7 @@ import (
 
 type LoginController struct{}
 
-func (controller LoginController) Get(w http.ResponseWriter, r *http.Request) {
+// GetLoginPage returns the login page
+func (controller LoginController) GetLoginPage(w http.ResponseWriter, r *http.Request) {
 	w.Write([]byte("hwllo"))
 }

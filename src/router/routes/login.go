@@ -11,7 +11,14 @@ var loginRoutes = []Route{
 	{
 		URI:       "/",
 		method:    http.MethodGet,
-		handler:   controllers.LoginController{}.Get,
+		handler:   controllers.LoginController{}.GetLoginPage,
+		needsAuth: false,
+	},
+
+	{
+		URI:       "/login",
+		method:    http.MethodGet,
+		handler:   controllers.LoginController{}.GetLoginPage,
 		needsAuth: false,
 	},
 }
