@@ -20,4 +20,8 @@ func ConfigureLoginRoutes(router *mux.Router) {
 	for _, route := range loginRoutes {
 		router.HandleFunc(route.URI, route.handler).Methods(route.method)
 	}
+
+	assetsFileServer := http.FileServer(http.Dir("src/assets/"))
+
+	router.PathPrefix("/assets/").Handler(http.StripPrefix("/assets/", assetsFileServer))
 }

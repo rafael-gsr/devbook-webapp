@@ -3,10 +3,40 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title></title>
-    <link href="css/style.css" rel="stylesheet" />
+    <title>Devbook - Login</title>
+
+    <link href="/assets/css/login.css" type="text/css" rel="stylesheet" />
   </head>
+
   <body>
-    <h1>Login Page</h1>
+    <div class="login_container">
+      <h1>Login Page</h1>
+
+      <div>
+        <form class="login__form" id="login_form">
+          <span>Wellcome to the Devbook!</span>
+
+          <input
+            type="text"
+            name="email"
+            id="email"
+            required="required"
+            placeholder="Insert your email"
+          />
+
+          <input
+            type="password"
+            name="password"
+            id="password"
+            required="required"
+            placeholder="Insert your password"
+          />
+
+          <a class="login__form__create_account" href="#">Create account</a>
+
+          <button class="login__form__submit_btn" type="submit">Login</button>
+        </form>
+      </div>
+    </div>
   </body>
 </html>
