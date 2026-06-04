@@ -2,6 +2,7 @@
 package utils
 
 import (
+	"fmt"
 	"net/http"
 	"text/template"
 )
@@ -14,5 +15,9 @@ func ConfigureTemplates() {
 }
 
 func WriteTemplate(w http.ResponseWriter, templateName string, data any) {
-	templates.ExecuteTemplate(w, templateName, data)
+	error := templates.ExecuteTemplate(w, templateName, data)
+
+	if error != nil {
+		fmt.Println(error)
+	}
 }
